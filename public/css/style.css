@@ -1,0 +1,215 @@
+/* public/css/style.css - Enhanced Styles */
+
+/* Global Variables and Reset */
+:root {
+    --primary-color: #387ad6; /* Primary Blue */
+    --primary-hover: #2a61b3;
+    --accent-color: #ffc107; /* Yellow Accent */
+    --bg-light: #f8f9fa;
+    --text-dark: #343a40;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* --- Utility Classes --- */
+
+/* Button Styling */
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px; /* Pill shape */
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btn.primary {
+    background-color: var(--primary-color);
+    color: white;
+    box-shadow: 0 4px 10px rgba(56, 122, 214, 0.4);
+}
+
+.btn.primary:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(56, 122, 214, 0.5);
+}
+
+
+/* --- Layout Components --- */
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem; 
+    background-color: white;
+    box-shadow: var(--shadow-light);
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--text-dark);
+    margin-left: 1.5rem;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--primary-color);
+}
+
+/* --- Sections --- */
+
+/* Hero Section */
+#hero {
+    background: linear-gradient(135deg, #4a90e2, var(--primary-color)); 
+    color: white;
+    text-align: center;
+    padding: 6rem 1rem; 
+    border-bottom-left-radius: 30px; 
+    border-bottom-right-radius: 30px;
+}
+
+#hero h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+#hero p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Courses Section */
+#courses {
+    padding: 4rem 1rem;
+    text-align: center;
+    max-width: 1200px; 
+    margin: 0 auto;
+}
+
+#courses h2 {
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    color: var(--primary-color);
+}
+
+.course-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px; 
+}
+
+/* Course Card Style */
+.course-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: var(--shadow-light); 
+    padding: 2rem;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 5px solid var(--primary-color); /* Highlight color */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    height: 100%; /* Ensures all cards are the same height */
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); 
+}
+
+.course-card h3 {
+    color: var(--primary-color);
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.course-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    padding-top: 10px;
+    border-top: 1px dashed #e9ecef;
+}
+
+.course-meta span strong {
+    color: var(--text-dark);
+}
+
+/* About Section */
+#about {
+    padding: 4rem 1rem;
+    background-color: #e9ecef;
+    text-align: center;
+}
+
+#about h2 {
+    color: var(--text-dark);
+    margin-bottom: 3rem;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    flex: 1;
+}
+
+.feature-card h3 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: var(--text-dark);
+    color: white;
+    font-size: 0.9rem;
+}
